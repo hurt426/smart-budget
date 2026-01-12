@@ -1,5 +1,5 @@
 {
-  "name": "@repo/api",
+  "name": "@repo/core",
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
@@ -8,8 +8,8 @@
     "build": "tsc -b -v",
     "lint": "eslint \"{src,apps,libs,test}/**/*.ts\""
   },
-  "main": "./dist/entry.js",
-  "types": "./dist/entry.d.ts",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "files": [
     "./dist/**"
   ],
@@ -18,8 +18,8 @@
   },
   "exports": {
     ".": {
-      "import": "./dist/entry.js",
-      "require": "./dist/entry.js"
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
     },
     "./*": {
       "import": "./dist/*.js",
