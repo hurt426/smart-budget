@@ -1,5 +1,5 @@
 import type { Link } from '@repo/core';
-// import { prisma } from '@repo/db';
+import { prisma } from '@repo/db';
 import TransactionsGrid from './_components/TransactionsGrid';
 
 async function getLinks(): Promise<Link[]> {
@@ -21,7 +21,7 @@ async function getLinks(): Promise<Link[]> {
 
 export default async function HomePage() {
   const links = await getLinks();
-  // const user = await prisma.user.findFirst();
-  // console.log('HomePage:', { links, user });
+  const user = await prisma.user.findFirst();
+  console.log('HomePage:', { links, user });
   return <TransactionsGrid />;
 }
